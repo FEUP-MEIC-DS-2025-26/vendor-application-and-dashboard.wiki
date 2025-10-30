@@ -12,7 +12,7 @@ These two modules work together to support ethical, transparent trade — enabli
 
 ### 🏗️ Product Modules
 
-* [Vendor Application Overview](WIKI_VENDOR_DASHBOARD_DETAILED.md#3-vendor-application-module)
+* [Vendor Application Overview](https://github.com/FEUP-MEIC-DS-2025-26/vendor-application-and-dashboard/wiki/Vendor-Application-Overview)
 * [Seller Dashboard Overview](WIKI_VENDOR_DASHBOARD_DETAILED.md#4-seller-dashboard-module)
 * [Admin Review Workflow](WIKI_VENDOR_DASHBOARD_DETAILED.md#5-admin-review-workflow)
 
