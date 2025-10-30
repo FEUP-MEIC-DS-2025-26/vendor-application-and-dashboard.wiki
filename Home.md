@@ -31,7 +31,7 @@ These two modules work together to support ethical, transparent trade — enabli
 
 ### 🚀 Development Resources
 
-* [Project Setup & Run Guide](README.md#🚀-how-to-run-development)
+* [Project Setup & Run Guide](Setup and Run Guide)
 * [Frontend Folder Structure](README.md#📁-project-structure)
 * [Backend Architecture](README.md#📁-project-structure)
 
