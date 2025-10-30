@@ -31,7 +31,7 @@ These two modules work together to support ethical, transparent trade — enabli
 
 ### 🚀 Development Resources
 
-* [Project Setup & Run Guide](Setup and Run Guide)
+* [Project Setup & Run Guide](https://github.com/FEUP-MEIC-DS-2025-26/vendor-application-and-dashboard/wiki/Setup-and-Run-Guide)
 * [Frontend Folder Structure](README.md#📁-project-structure)
 * [Backend Architecture](README.md#📁-project-structure)
 
